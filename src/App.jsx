@@ -13,14 +13,12 @@ import WeeklyPrediction from "./functionality/weekly_predictions";
 function App() {
   return (
     <div className="starter-container">
-      {/* ---------------------------------------------------- */}
       <div className="heading-container">
         <h1 className="heading">Weather App</h1>
       </div>
       <div className="input-container">
         <InputManager />
       </div>
-      {/* ---------------------------------------------------- */}
 
       <div className="todays-container">
         <div className="place-information">

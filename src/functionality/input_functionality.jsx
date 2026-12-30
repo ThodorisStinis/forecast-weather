@@ -25,15 +25,13 @@ function InputManager() {
 
   return (
     <div className="created-input-container">
-      <div>
-        <input
-          value={cityForSearching}
-          type="text"
-          className="input-field"
-          placeholder="Search city...."
-          onChange={(e) => setCityForSearching(e.target.value)}
-        />
-      </div>
+      <input
+        value={cityForSearching}
+        type="text"
+        className="input-field"
+        placeholder="Search city...."
+        onChange={(e) => setCityForSearching(e.target.value)}
+      />
       <div>
         <button className="search-button" onClick={HandleNewInformation}>
           🔍

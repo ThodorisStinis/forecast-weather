@@ -2,13 +2,13 @@
   font-size: 45px;
   cursor: pointer;
   background-color: inherit;
-  border: 3px solid rgba(26, 24, 24, 0.503);
-  border-radius: 10px;
+  border: none;
   padding: 10px;
   color: inherit;
 }
 .input-field:hover {
   cursor: pointer;
+  border: none;
 }
 
 .search-button {
@@ -20,8 +20,8 @@
 
 .search-button:hover {
   cursor: pointer;
-  border: 3px solid rgba(26, 24, 24, 0.503);
-  border-radius: 10px;
+  opacity: 0.5;
+  transform: scale(0.9);
 }
 
 .created-input-container {
@@ -29,4 +29,7 @@
   align-items: center;
   justify-content: center;
   margin: 0;
+  border: 3px solid rgba(26, 24, 24, 0.503);
+  border-radius: 10px;
+  margin: 0 50px 0 50px;
 }
